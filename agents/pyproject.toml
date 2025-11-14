@@ -5,7 +5,7 @@ description = "AI employees of software company"
 authors = [
     {name = "AiNexusHub", email = "liporerg@gmail.com"},
 ]
-dependencies = ["langchain>=1.0.5", "langgraph>=1.0.3"]
+dependencies = ["langchain>=1.0.5", "langgraph>=1.0.3", "dotenv>=0.9.9", "langchain-community>=0.4.1", "langchain-deepseek>=1.0.1", "pyjwt>=2.10.1"]
 requires-python = ">=3.11"
 readme = "README.md"
 license = {text = "MIT"}
